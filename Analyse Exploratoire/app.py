@@ -3,7 +3,6 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 from pathlib import Path
-pip install plotly
 
 # ---- KaggleHub (pip install kagglehub) ----
 try:
@@ -128,4 +127,3 @@ fig2 = px.scatter(
     opacity=0.5
 )
 st.plotly_chart(fig2, use_container_width=True)
-
